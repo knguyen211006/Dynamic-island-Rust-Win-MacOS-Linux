@@ -1,0 +1,199 @@
+/* ===== FLOATING ISLAND PILL ===== */
+.island-stage {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 8px;
+}
+
+.island-shell {
+  position: relative;
+  background: rgba(9, 12, 19, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(22px);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.island-shell.is-flashing {
+  border-color: var(--amber);
+  box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.45), 0 0 28px rgba(251, 191, 36, 0.45);
+}
+
+.pill-row {
+  height: 100%;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+
+.pill-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.pill-dot.rust {
+  background: #f97316;
+  box-shadow: 0 0 10px #f97316;
+}
+
+.pill-dot.alert {
+  background: var(--amber);
+  box-shadow: 0 0 12px var(--amber);
+}
+
+.pill-clock {
+  font-weight: 700;
+}
+
+.pill-sep {
+  color: var(--muted);
+}
+
+.pill-metric {
+  color: #cbd5e1;
+  font-size: 12px;
+}
+
+.pill-badge-rust {
+  margin-left: auto;
+  font-size: 11px;
+  font-weight: 600;
+  color: #7dd3fc;
+  background: rgba(56, 189, 248, 0.14);
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.pill-track-title,
+.pill-alert-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 600;
+  flex: 1;
+}
+
+.pill-source {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.pill-queue {
+  background: rgba(251, 191, 36, 0.22);
+  color: var(--amber);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 999px;
+}
+
+.eq-mini {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 12px;
+}
+
+.eq-mini i {
+  display: block;
+  width: 2.5px;
+  height: 10px;
+  background: var(--cyan);
+  border-radius: 2px;
+  animation: eqPulse 0.8s ease-in-out infinite alternate;
+}
+
+.eq-mini i:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.eq-mini i:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes eqPulse {
+  from {
+    height: 3px;
+  }
+  to {
+    height: 12px;
+  }
+}
+
+.expanded-wrap {
+  position: relative;
+  padding: 12px 16px 14px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  cursor: default;
+  gap: 10px;
+}
+
+.expanded-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+
+.tab-pills,
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.tab-pills button,
+.icon-chip,
+.icon-btn {
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.04);
+  color: #cbd5e1;
+  border-radius: 999px;
+  padding: 4px 9px;
+  font-size: 11.5px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.tab-pills button.active {
+  background: rgba(56, 189, 248, 0.18);
+  border-color: rgba(56, 189, 248, 0.55);
+  color: #fff;
+}
+
+.tab-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--amber);
+}
+
+.icon-btn {
+  padding: 5px;
+}
+
+.panel-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow: hidden;
+}
+

@@ -1,0 +1,45 @@
+/* ===== PHASE 2 PANELS & THEMES ===== */
+.theme-emerald {
+  --cyan: #34d399;
+}
+.theme-amber {
+  --cyan: #fbbf24;
+}
+.theme-rose {
+  --cyan: #fb7185;
+}
+
+.appearance-light .island-shell {
+  background: rgba(248, 250, 252, 0.94);
+  color: #0f172a;
+  border-color: rgba(15, 23, 42, 0.14);
+}
+.appearance-light .pill-metric,
+.appearance-light .media-artist,
+.appearance-light .agent-mem,
+.appearance-light .row-sub {
+  color: #475569;
+}
+.appearance-light .tab-pills button,
+.appearance-light .chip,
+.appearance-light .mini-icon,
+.appearance-light .icon-chip,
+.appearance-light .icon-btn {
+  color: #1e293b;
+  background: rgba(15, 23, 42, 0.06);
+  border-color: rgba(15, 23, 42, 0.14);
+}
+.appearance-light .agent-row,
+.appearance-light .stat-box,
+.appearance-light .media-hero,
+.appearance-light .lyrics-bar {
+  background: rgba(15, 23, 42, 0.04);
+  border-color: rgba(15, 23, 42, 0.1);
+}
+.appearance-light .note-title-input,
+.appearance-light .note-body-input,
+.appearance-light .inline-form input {
+  color: #0f172a;
+  background: rgba(255, 255, 255, 0.8);
+}
+

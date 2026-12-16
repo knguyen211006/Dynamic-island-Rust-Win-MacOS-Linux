@@ -1,0 +1,21 @@
+/* --- Live Audio Spectrum Visualizer --- */
+.media-spectrum {
+  display: flex;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  flex-shrink: 0;
+}
+
+.spectrum-hero,
+.eq-canvas,
+.spectrum-canvas {
+  display: block;
+}
+
+.eq-canvas {
+  flex-shrink: 0;
+}
+

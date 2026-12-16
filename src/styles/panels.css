@@ -1,0 +1,314 @@
+.scroll-list {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  overflow: auto;
+  min-height: 0;
+}
+
+.inline-form {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.inline-form input {
+  flex: 1;
+  background: rgba(0, 0, 0, 0.34);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  color: #fff;
+  padding: 6px 10px;
+  font-size: 12px;
+  user-select: text;
+}
+
+.inline-ok {
+  font-size: 11.5px;
+  color: var(--emerald);
+}
+
+.full-w {
+  width: 100%;
+  justify-content: center;
+}
+
+.split-notes {
+  flex-direction: row !important;
+  gap: 10px;
+}
+
+.notes-sidebar {
+  width: 185px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.notes-list {
+  flex: 1;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.note-item {
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.035);
+  color: inherit;
+  border-radius: 9px;
+  padding: 7px 9px;
+  text-align: left;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.note-item.active {
+  border-color: var(--cyan);
+  background: rgba(56, 189, 248, 0.14);
+}
+
+.note-item-title {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.notes-editor {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.editor-bar {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.note-title-input {
+  flex: 1;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 6px 10px;
+  user-select: text;
+}
+
+.note-body-input {
+  flex: 1;
+  resize: none;
+  background: rgba(0, 0, 0, 0.28);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: #e2e8f0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  padding: 9px 10px;
+  font-family: inherit;
+  user-select: text;
+}
+
+.active-pin {
+  color: var(--amber);
+  border-color: rgba(251, 191, 36, 0.5);
+}
+
+.row-grow {
+  flex: 1;
+  min-width: 0;
+}
+
+.row-sub {
+  font-size: 10.5px;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.water-card,
+.timer-card,
+.pdf-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.water-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.water-stage {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.water-sub {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.water-btns,
+.timer-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.progress-track.tall {
+  height: 10px;
+}
+
+.budget-summary {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.money-tag {
+  color: var(--amber);
+  font-size: 12px;
+}
+
+.quick-life-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.qr-preview {
+  width: 96px;
+  height: 96px;
+  border-radius: 8px;
+  background: #fff;
+  padding: 4px;
+  align-self: center;
+}
+
+.timer-card {
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+.timer-digits {
+  font-size: 46px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--cyan);
+}
+
+.pdf-card {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex: 1;
+}
+
+.pdf-title {
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.pdf-drop-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1px dashed var(--cyan);
+  background: rgba(56, 189, 248, 0.12);
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.settings-strip {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 11px 12px;
+}
+
+.setting-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.phase2-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.p2-pill {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 9px 12px;
+  font-size: 12px;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.p2-pill strong {
+  color: #f8fafc;
+  margin-left: auto;
+}
+
+.inline-form input, .inline-form > *, .clip-list .agent-row, .shelf-item { min-width: 0; }
+.inline-form .chip, .clip-list .chip, .shelf-item .chip { flex-shrink: 0; white-space: nowrap; }
+.inline-error { font-size: 11.5px; color: var(--rose); }
+.clip-filters { align-items: center; }
+.clip-thumb { width: 54px; height: 38px; object-fit: contain; background: rgba(128,128,128,.12); border-radius: 6px; }
+.clip-list .agent-row, .shelf-item { flex-shrink: 0; }
+.shelf-drag { cursor: grab; touch-action: none; }
+.shelf-drag:active { cursor: grabbing; }
+.shelf-formats { display: flex; justify-content: flex-end; gap: 6px; padding: 6px 10px; }
+.shelf-panel .inline-ok, .lan-drop-title strong { white-space: nowrap; text-overflow: ellipsis; overflow: hidden; }
+.shelf-panel .inline-ok { user-select: text; }
+.appearance-light .island-shell { --muted: #475569; }
+.appearance-light .inline-error { color: #b91c1c; }
+.appearance-light .inline-ok { color: #047857; }
+.appearance-light .pdf-title, .appearance-light .pdf-drop-btn { color: inherit; }
+.appearance-light .lan-drop-url code { color: #075985; background: #e0f2fe; }
+.appearance-light .chip.on, .appearance-light .tab-pills button.active {
+  background: color-mix(in srgb, var(--cyan) 20%, transparent);
+  border-color: color-mix(in srgb, var(--cyan) 55%, #334155);
+  color: #0f172a;
+}
+.appearance-light .chip.accent { background: #fef3c7; color: #78350f; border-color: #fbbf24; }
+.panel-body button:disabled { opacity: .65; cursor: default; }
+
+.tools-panel > .ai-filter-row:first-child { gap: 4px; }
+.tools-panel > .ai-filter-row:first-child .chip { padding-inline: 7px; font-size: 11px; }
+.appearance-light .quick-life-grid small, .appearance-light .timer-digits { color: #075985; }
+.appearance-light .money-tag { color: #854d0e; }
+.appearance-light .mirror-box { background: rgba(15, 23, 42, .06); }
+.appearance-light .active-pin { border-color: #d97706; color: #92400e; }

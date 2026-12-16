@@ -1,0 +1,158 @@
+/* ===================================================================
+   v2.1 — WIN11 CONTROL CENTER, SPECTRUM, BT POPUP, PALETTE, D&D
+   =================================================================== */
+
+/* --- Topbar Ctrl+K chip --- */
+.kbd-chip {
+  padding: 4px 8px;
+  font-size: 11px;
+  gap: 5px;
+}
+
+.kbd-chip span {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.07);
+  padding: 1px 5px;
+  border-radius: 5px;
+}
+
+.kbd-chip:hover {
+  border-color: color-mix(in srgb, var(--cyan) 55%, transparent);
+  color: #fff;
+}
+
+/* --- Drag & Drop Highlight + Toast --- */
+.island-shell.is-drag-over {
+  border-color: var(--emerald);
+  box-shadow:
+    0 0 0 2px rgba(52, 211, 153, 0.55),
+    0 0 32px rgba(52, 211, 153, 0.35),
+    0 14px 40px rgba(0, 0, 0, 0.65);
+}
+
+.drop-overlay-pill {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  background: rgba(6, 78, 59, 0.92);
+  color: #d1fae5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-size: 12.5px;
+  font-weight: 600;
+  backdrop-filter: blur(8px);
+}
+
+.shelf-drop-hint {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 11px;
+  border-radius: 10px;
+  border: 1px dashed color-mix(in srgb, var(--cyan) 42%, transparent);
+  background: color-mix(in srgb, var(--cyan) 7%, transparent);
+  font-size: 11.5px;
+  color: #cbd5e1;
+}
+
+.island-toast {
+  position: absolute;
+  left: 50%;
+  bottom: 12px;
+  transform: translateX(-50%);
+  z-index: 40;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  background: rgba(6, 78, 59, 0.94);
+  border: 1px solid rgba(52, 211, 153, 0.55);
+  color: #ecfdf5;
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  white-space: nowrap;
+  pointer-events: none;
+  animation: toastIn 0.2s ease-out;
+}
+
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 8px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+/* --- Bluetooth Battery Popup in Compact Pill --- */
+.pill-row.bt-popup {
+  gap: 9px;
+}
+
+.bt-battery {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: auto;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #6ee7b7;
+}
+
+.bt-battery svg {
+  transform: rotate(-90deg);
+}
+
+.bt-battery .ring-bg {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.14);
+  stroke-width: 2.6;
+}
+
+.bt-battery .ring-fg {
+  fill: none;
+  stroke: #34d399;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  transition: stroke-dasharray 0.35s ease;
+}
+
+.reminder-banner {
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--amber) 10%, transparent);
+  font-size: 12px;
+  cursor: default;
+}
+.mode-compact .reminder-banner { height: 100%; padding: 0 14px; }
+.reminder-banner > svg { color: var(--amber); }
+.reminder-title {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: left;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  padding: 4px 0;
+}
+.reminder-title:hover { text-decoration: underline; }
+.reminder-banner .chip { flex-shrink: 0; }
+.appearance-light .reminder-banner > svg { color: #92400e; }
+.island-toast { max-width: 96%; white-space: normal; overflow-wrap: anywhere; }

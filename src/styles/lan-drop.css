@@ -1,0 +1,57 @@
+/* --- Feature #5: LAN Drop QR Card --- */
+.lan-drop-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: rgba(56, 189, 248, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.4);
+}
+
+.lan-qr-img {
+  width: 78px;
+  height: 78px;
+  border-radius: 8px;
+  background: #fff;
+  padding: 4px;
+  flex-shrink: 0;
+}
+
+.lan-drop-meta {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.lan-drop-title {
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.lan-drop-url {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.lan-drop-url code {
+  font-size: 11.5px;
+  color: #7dd3fc;
+  background: rgba(0, 0, 0, 0.32);
+  padding: 2px 7px;
+  border-radius: 6px;
+  user-select: text;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lan-drop-sub {
+  font-size: 11px;
+  color: var(--muted);
+}
+

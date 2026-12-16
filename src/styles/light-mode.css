@@ -1,0 +1,226 @@
+/* --- Light Mode Overrides for v2.1 --- */
+.appearance-light .cc-card,
+.appearance-light .cc-telemetry,
+.appearance-light .cc-tel-item,
+.appearance-light .cc-slider-row {
+  background: rgba(15, 23, 42, 0.04);
+  border-color: rgba(15, 23, 42, 0.1);
+}
+
+.appearance-light .cc-tile {
+  background: rgba(15, 23, 42, 0.06);
+  border-color: rgba(15, 23, 42, 0.12);
+  color: #0f172a;
+}
+
+.appearance-light .cc-tile:hover:not(:disabled) {
+  background: rgba(15, 23, 42, 0.1);
+}
+
+.appearance-light .cc-tile-icon,
+.appearance-light .cc-slider-icon,
+.appearance-light .cc-icon-btn,
+.appearance-light .cc-mini-btn {
+  background: rgba(15, 23, 42, 0.07);
+  color: #1e293b;
+  border-color: rgba(15, 23, 42, 0.14);
+}
+
+.appearance-light .cc-tile.on {
+  color: #0f172a;
+}
+
+.appearance-light .cc-tile.on .cc-tile-icon,
+.appearance-light .cc-tile.on .cc-tile-chev,
+.appearance-light .cc-tile.on .cc-tile-text small {
+  color: #0f172a;
+}
+
+.appearance-light .cc-slider-val,
+.appearance-light .cc-battery,
+.appearance-light .shelf-drop-hint {
+  color: #0f172a;
+}
+
+.appearance-light .cc-select {
+  background: rgba(255, 255, 255, 0.9);
+  color: #0f172a;
+  border-color: rgba(15, 23, 42, 0.16);
+}
+
+.appearance-light .cc-footer {
+  border-top-color: rgba(15, 23, 42, 0.1);
+}
+
+.appearance-light .cc-dot.on {
+  border-color: #0f172a;
+}
+
+.appearance-light .palette-card {
+  background: rgba(248, 250, 252, 0.98);
+  color: #0f172a;
+}
+
+.appearance-light .palette-input-row input,
+.appearance-light .palette-row {
+  color: #0f172a;
+}
+
+.appearance-light .palette-foot {
+  background: rgba(15, 23, 42, 0.04);
+}
+
+.appearance-light .media-spectrum {
+  background: rgba(15, 23, 42, 0.07);
+  border-color: rgba(15, 23, 42, 0.12);
+}
+
+/* --- Monitor Window Light Mode --- */
+.monitor-root.appearance-light {
+  --bg: #f8fafc;
+  --card: rgba(255, 255, 255, 0.9);
+  --border: rgba(15, 23, 42, 0.12);
+  --text: #0f172a;
+  --muted: #475569;
+  color: #0f172a;
+}
+
+.monitor-root.appearance-light .rust-pill {
+  color: #c2410c;
+  background: rgba(249, 115, 22, 0.14);
+  border-color: rgba(234, 88, 12, 0.35);
+}
+
+.monitor-root.appearance-light .phase-pill {
+  color: #0369a1;
+  background: rgba(14, 165, 233, 0.13);
+  border-color: rgba(14, 165, 233, 0.35);
+}
+
+.monitor-root.appearance-light .pid-pill {
+  color: #334155;
+  background: rgba(15, 23, 42, 0.06);
+}
+
+.monitor-root.appearance-light .mon-sub code {
+  color: #0369a1;
+  background: rgba(14, 165, 233, 0.12);
+}
+
+.monitor-root.appearance-light .mon-btn {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: rgba(15, 23, 42, 0.14);
+  color: #0f172a;
+}
+
+.monitor-root.appearance-light .mon-btn:hover {
+  background: #ffffff;
+  border-color: rgba(15, 23, 42, 0.24);
+}
+
+.monitor-root.appearance-light .mon-btn.primary {
+  background: linear-gradient(135deg, #0ea5e9, #6366f1);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.monitor-root.appearance-light .mon-btn.primary:hover {
+  background: linear-gradient(135deg, #0284c7, #4f46e5);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.monitor-root.appearance-light .mon-btn.accent {
+  background: #fef3c7;
+  border-color: #f59e0b;
+  color: #92400e;
+}
+
+.monitor-root.appearance-light .mon-btn.danger {
+  background: #fff1f2;
+  border-color: #fda4af;
+  color: #be123c;
+}
+
+.monitor-root.appearance-light .kpi-card,
+.monitor-root.appearance-light .mon-card {
+  background: rgba(255, 255, 255, 0.92);
+  border-color: rgba(15, 23, 42, 0.11);
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+
+.monitor-root.appearance-light .kpi-card.accent {
+  border-color: rgba(14, 165, 233, 0.45);
+  box-shadow: 0 4px 20px rgba(14, 165, 233, 0.1);
+}
+
+.monitor-root.appearance-light .kpi-value {
+  color: #0f172a;
+}
+
+.monitor-root.appearance-light .kpi-value.green {
+  color: #047857;
+}
+
+.monitor-root.appearance-light .kpi-value.amber {
+  color: #b45309;
+}
+
+.monitor-root.appearance-light .p2-pill {
+  background: rgba(255, 255, 255, 0.86);
+  border-color: rgba(15, 23, 42, 0.11);
+  color: #334155;
+}
+
+.monitor-root.appearance-light .p2-pill strong {
+  color: #0f172a;
+}
+
+.monitor-root.appearance-light .spark-box {
+  background: #f1f5f9;
+  border-color: rgba(15, 23, 42, 0.1);
+}
+
+.monitor-root.appearance-light .bar-track {
+  background: rgba(15, 23, 42, 0.09);
+}
+
+.monitor-root.appearance-light .media-live-strip {
+  background: rgba(15, 23, 42, 0.035);
+  border-color: rgba(15, 23, 42, 0.1);
+}
+
+.monitor-root.appearance-light .mon-fft-box {
+  background: rgba(15, 23, 42, 0.05);
+  border-color: rgba(15, 23, 42, 0.1);
+}
+
+.monitor-root.appearance-light .log-row {
+  background: rgba(15, 23, 42, 0.035);
+}
+
+.monitor-root.appearance-light .log-msg {
+  color: #1e293b;
+}
+
+.monitor-root.appearance-light .cat-system {
+  color: #0369a1;
+}
+
+.monitor-root.appearance-light .cat-ai {
+  color: #b45309;
+}
+
+.monitor-root.appearance-light .cat-media {
+  color: #6d28d9;
+}
+
+.monitor-root.appearance-light .cat-webhook {
+  color: #047857;
+}
+
+.monitor-root.appearance-light .cat-ipc {
+  color: #be185d;
+}
+
+

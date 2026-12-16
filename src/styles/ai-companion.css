@@ -1,0 +1,24 @@
+/* --- Feature #7: AI Watchers & Companion Extension --- */
+.companion-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid var(--border);
+}
+
+.watcher-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.watcher-badge.on {
+  color: #6ee7b7;
+}
+

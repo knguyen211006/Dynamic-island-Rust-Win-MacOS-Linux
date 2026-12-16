@@ -1,0 +1,32 @@
+/* --- Light Mode Overrides for v2.2 --- */
+.appearance-light .idle-weather-chip,
+.appearance-light .weather-card,
+.appearance-light .cc-island-prefs,
+.appearance-light .companion-bar,
+.appearance-light .av-card {
+  background: rgba(15, 23, 42, 0.05);
+  border-color: rgba(15, 23, 42, 0.12);
+  color: #0f172a;
+}
+
+.appearance-light .idle-meet-chip {
+  background: rgba(14, 165, 233, 0.14);
+  color: #0369a1;
+}
+
+.appearance-light .cc-seg {
+  background: rgba(15, 23, 42, 0.06);
+}
+
+.appearance-light .cc-seg button.on {
+  color: #0f172a;
+}
+
+.appearance-light .studio-ocr-box {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.appearance-light .studio-ocr-box textarea {
+  color: #0f172a;
+}
+

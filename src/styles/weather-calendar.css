@@ -1,0 +1,112 @@
+.cal-weather-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+  min-height: 0;
+}
+
+.weather-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.weather-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.weather-main {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.weather-temp {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.weather-temp small {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.weather-sub {
+  font-size: 11.5px;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.rain-pill {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #fde68a;
+  background: rgba(251, 191, 36, 0.18);
+  padding: 1px 6px;
+  border-radius: 999px;
+}
+
+.meet-time-pill {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #cbd5e1;
+}
+
+.meet-time-pill.soon {
+  background: rgba(251, 191, 36, 0.2);
+  color: #fde68a;
+}
+
+.cal-weather-layout { overflow-y: auto; scrollbar-width: thin; gap: 6px; }
+.cal-weather-layout > * { flex-shrink: 0; }
+.cal-weather-layout .weather-card { padding: 6px 10px; gap: 5px; }
+.quick-reminder input { border-color: color-mix(in srgb, var(--cyan) 50%, transparent); }
+.month-agenda { display: grid; grid-template-columns: 226px minmax(0, 1fr); gap: 9px; flex: 1 0 174px; min-height: 174px; }
+.month-agenda .scroll-list { min-width: 0; }
+.mini-month { border: 1px solid var(--border); border-radius: 13px; padding: 6px 8px; }
+.mini-month header { display: flex; gap: 4px; align-items: center; font-size: 11px; }
+.mini-month header strong { flex: 1; text-align: center; }
+.mini-month .chip { padding: 3px 6px; font-size: 10.5px; }
+.month-days { display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; margin-top: 3px; }
+.month-days span { color: var(--muted); font-size: 10px; line-height: 17px; }
+.month-days button {
+  position: relative;
+  height: 20px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+.month-days .scheduled::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: calc(50% - 2px);
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--cyan);
+}
+.month-days [aria-current] { border-color: var(--cyan); font-weight: bold; }
+.month-days button:hover { background: color-mix(in srgb, var(--cyan) 22%, transparent); }
+.month-days button[aria-pressed='true'] { background: var(--cyan); color: #0f172a; }
+.month-days button[aria-pressed='true']::after { background: currentColor; }
+.appearance-light .meet-time-pill, .appearance-light .rain-pill { color: #334155; }
+.appearance-light .meet-time-pill.soon { color: #854d0e; }

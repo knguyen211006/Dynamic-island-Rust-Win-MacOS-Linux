@@ -1,0 +1,19 @@
+/* --- Monitor Window v2.1 extras --- */
+.mon-flags {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.mon-fft-box {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 8px;
+  border-radius: 9px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
