@@ -83,7 +83,7 @@ impl AiSessionWatcherService {
             .flatten()
         {
             if let Some(found) = find_newest_file(&root, 5, &["jsonl"]) {
-                if codex_best.as_ref().is_none_or(|(_, best_mt)| found.1 > *best_mt) {
+                if is_newer_candidate(&found, &codex_best) {
                     codex_best = Some(found);
                 }
             }
@@ -511,6 +511,13 @@ fn file_mtime_and_len(path: &Path) -> Option<(u128, u64)> {
     Some((mtime_ms, meta.len()))
 }
 
+fn is_newer_candidate(cand: &(PathBuf, u128), best: &Option<(PathBuf, u128)>) -> bool {
+    match best {
+        None => true,
+        Some((bp, bm)) => cand.1 > *bm || (cand.1 == *bm && cand.0 > *bp),
+    }
+}
+
 fn find_newest_antigravity_transcript(brain_dir: &Path) -> Option<(PathBuf, u128)> {
     let rd = fs::read_dir(brain_dir).ok()?;
     let mut best: Option<(PathBuf, u128)> = None;
@@ -522,8 +529,9 @@ fn find_newest_antigravity_transcript(brain_dir: &Path) -> Option<(PathBuf, u128
         let candidate = p.join(".system_generated").join("logs").join("transcript.jsonl");
         if candidate.is_file() {
             if let Some((mt, _)) = file_mtime_and_len(&candidate) {
-                if best.as_ref().is_none_or(|(_, b)| mt > *b) {
-                    best = Some((candidate, mt));
+                let item = (candidate, mt);
+                if is_newer_candidate(&item, &best) {
+                    best = Some(item);
                 }
             }
         }
@@ -553,8 +561,9 @@ fn find_newest_file(dir: &Path, depth: u8, exts: &[&str]) -> Option<(PathBuf, u1
         if meta.is_file() {
             let ext = p.extension().and_then(|e| e.to_str()).unwrap_or("");
             if exts.iter().any(|want| ext.eq_ignore_ascii_case(want)) {
-                if best.as_ref().is_none_or(|(_, b)| mt > *b) {
-                    best = Some((p, mt));
+                let item = (p, mt);
+                if is_newer_candidate(&item, &best) {
+                    best = Some(item);
                 }
             }
         } else if meta.is_dir() {
@@ -562,11 +571,11 @@ fn find_newest_file(dir: &Path, depth: u8, exts: &[&str]) -> Option<(PathBuf, u1
         }
     }
 
-    // Visit most recently modified subdirectories first
-    subdirs.sort_by(|a, b| b.1.cmp(&a.1));
+    // Visit most recently modified subdirectories first (lexicographic tie-break)
+    subdirs.sort_by(|a, b| b.1.cmp(&a.1).then_with(|| b.0.cmp(&a.0)));
     for (sub, _) in subdirs.into_iter().take(24) {
         if let Some(found) = find_newest_file(&sub, depth - 1, exts) {
-            if best.as_ref().is_none_or(|(_, b)| found.1 > *b) {
+            if is_newer_candidate(&found, &best) {
                 best = Some(found);
             }
         }
